@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "HyperCrusher",
+  "classifications": ["VintageStory", "Mod"],
+  "identity": "Hyper.VintageStory.Mod",
+  "name": "Hypers VS Mod Template",
+  "shortName": "myvsmod",
+  "sourceName": "modtest",
+  "tags": { "language": "C#", "type": "project" },
+  "sources": [
+    {
+      "modifiers": [
+        { "exclude": ["**/bin/**", "**/obj/**", "**/.git/**", "**/.vs/**", "Releases/**", "README.org"] }
+      ]
+    }
+  ]
+}

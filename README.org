@@ -1,0 +1,51 @@
+* Hyper's Vsmod Template
+
+A =dotnet= template for Vintage Story mods. It is the official
+=vsmod= with a WSL-friendly dev loop bolted on:
+edit in Linux, build and run with Windows via a bash script that calls dotnet.exe.
+
+** Requirements
+
+- Vintage Story 1.22 or newer
+- .NET 10 SDK
+- =VINTAGE_STORY= user variable pointing at the game install folder
+- WSL
+
+** Install
+
+Clone this repo somewhere on your Windows drive where it can stay, then
+install it from that folder. Don't delete or move the folder afterwards.
+dotnet doesn't make its own copy of the template, it reads the files
+from this folder every time you create a mod. If the folder is gone, the
+template stops working.
+
+#+begin_src sh
+cd /mnt/c/Users/<you>/src
+git clone https://github.com/<you>/<repo>.git vs-template
+cd vs-template
+dotnet.exe new install .
+#+end_src
+
+** Create a mod
+
+The name must be lowercase letters and numbers only.
+
+#+begin_src sh
+cd /mnt/c/Users/<you>/src
+dotnet.exe new myvsmod -o newmod
+#+end_src
+
+** Usage
+
+| Command             | Result                                   |
+|---------------------+------------------------------------------|
+| =./build.sh=   | Build and package to =Releases/=         |
+| =./build.sh run= | Build, then launch the game with the mod |
+
+** Updating the template
+
+#+begin_src sh
+git pull
+dotnet.exe new install . --force
+#+end_src
+
