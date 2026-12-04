@@ -37,8 +37,8 @@ dotnet.exe new myvsmod -o newmod
 
 | Command             | Result                                   |
 |---------------------+------------------------------------------|
-| =./build.sh=   | Build and package to =Releases/=         |
-| =./build.sh run= | Build, then launch the game with the mod |
+| =./build=   | Build and package to =Releases/=         |
+| =./build run= | Build, then launch the game with the mod |
 
 ** Updating the template
 
