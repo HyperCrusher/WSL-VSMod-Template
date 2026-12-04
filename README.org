@@ -21,8 +21,8 @@ template stops working.
 
 #+begin_src sh
 cd /mnt/c/Users/<you>/src
-git clone https://github.com/<you>/<repo>.git vs-template
-cd vs-template
+git clone https://github.com/HyperCrusher/WSL-VSMod-Template
+cd WSL-VSMod-Template
 dotnet.exe new install .
 #+end_src
 
@@ -31,7 +31,6 @@ dotnet.exe new install .
 The name must be lowercase letters and numbers only.
 
 #+begin_src sh
-cd /mnt/c/Users/<you>/src
 dotnet.exe new myvsmod -o newmod
 #+end_src
 
