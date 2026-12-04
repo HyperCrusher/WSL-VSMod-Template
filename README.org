@@ -20,7 +20,6 @@ from this folder every time you create a mod. If the folder is gone, the
 template stops working.
 
 #+begin_src sh
-cd /mnt/c/Users/<you>/src
 git clone https://github.com/HyperCrusher/WSL-VSMod-Template
 cd WSL-VSMod-Template
 dotnet.exe new install .
